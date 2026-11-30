@@ -111,3 +111,7 @@ I help turn ideas into functional, well-crafted digital products, bringing toget
     <img src="https://raw.githubusercontent.com/versnic/versnic/main/profile-assets/icon-email-light.svg?i=gmail" alt="Email" width="40" />
   </picture></a>
 </p>
+
+<p align="center">
+  <a href="https://nverlaeken.com">nverlaeken.com</a>
+</p>
